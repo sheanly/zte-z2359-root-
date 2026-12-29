@@ -1,0 +1,4 @@
+build/*/bin/
+build/embed/su_daemon_aarch64_pie
+__pycache__/
+*.pyc
